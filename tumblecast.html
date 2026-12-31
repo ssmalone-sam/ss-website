@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TumbleCast — Scott</title>
+  <meta name="description" content="TumbleCast — an iPhone app for rolling one to four dice, with your choice of dice, pip and background colors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2JP9ST1FZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-P2JP9ST1FZ');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">SCOTT</a>
+      <div class="nav-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero project-hero">
+      <a class="back-link" href="index.html#projects">&larr; All projects</a>
+      <span class="tag">Project</span>
+      <h1><span>TumbleCast</span></h1>
+      <p class="lede">An iPhone app for rolling dice. Tap or shake to roll one to four dice, and make them yours with the colors of the dice, the pips and the background.</p>
+      <div class="cta-row">
+        <a class="button" href="https://ssmalone-sam.github.io/ssmalone-apps/tumblecast/" target="_blank" rel="noopener">Visit TumbleCast &rarr;</a>
+      </div>
+      <div class="phones">
+        <img src="images/tumblecast/four-dice.webp" width="600" height="1304" alt="TumbleCast rolling four dice in red, yellow, light blue and purple, totaling 13" />
+        <img src="images/tumblecast/colors.webp" width="600" height="1304" alt="TumbleCast's Colors panel: dice, pip and background colors for all dice or one at a time" />
+        <img src="images/tumblecast/two-dice.webp" width="600" height="1304" alt="TumbleCast rolling two white dice on green, totaling 6" />
+        <img src="images/tumblecast/three-dice.webp" width="600" height="1304" alt="TumbleCast rolling three dice" />
+      </div>
+    </section>
+
+    <section class="detail">
+      <h2>Why it exists</h2>
+      <p>A set of dice that's always in your pocket, and looks the way you want. No accounts, ads or in-app purchases.</p>
+      <ul class="points">
+        <li><strong>Tap or shake to roll.</strong> The dice tumble, the phone taps when they land, and the total shows with each die's number.</li>
+        <li><strong>One to four dice.</strong> Pick how many from the bar at the bottom.</li>
+        <li><strong>Your colors.</strong> Set the dice, pips and background for all the dice at once or for each die, from the palette or any color you like.</li>
+        <li><strong>Fair rolls.</strong> Every die comes from iOS's secure random number generator, so all six faces are equally likely, and earlier rolls never affect later ones.</li>
+        <li><strong>Accessible.</strong> VoiceOver reads the result, and Reduce Motion skips the tumble.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="links">
+      <a href="mailto:webdomain@ssmalone.net">webdomain@ssmalone.net</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="copyright">&copy; <span id="year"></span> SCOTT — INSERT COIN TO CONTINUE</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dayspan — Scott</title>
+  <meta name="description" content="Dayspan — sunrise, sunset and the weather for any U.S. place, from the National Weather Service, on iPhone." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2JP9ST1FZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-P2JP9ST1FZ');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">SCOTT</a>
+      <div class="nav-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero project-hero">
+      <a class="back-link" href="index.html#projects">&larr; All projects</a>
+      <span class="tag">Project</span>
+      <h1><span>Dayspan</span></h1>
+      <p class="lede">Sunrise, sunset and the weather for any place in the United States, from the National Weather Service and NOAA. An iPhone app with no accounts, ads or in-app purchases.</p>
+      <div class="cta-row">
+        <a class="button" href="https://ssmalone-sam.github.io/ssmalone-apps/dayspan/" target="_blank" rel="noopener">Visit Dayspan &rarr;</a>
+      </div>
+    </section>
+
+    <section class="detail">
+      <h2>Why it exists</h2>
+      <p>How much daylight is left today, and how much more will there be tomorrow? The National Weather Service publishes sunrise, sunset and twilight alongside its forecasts, so Dayspan puts the sun and the weather side by side, straight from the source.</p>
+      <ul class="points">
+        <li><strong>Today.</strong> The sun's arc across the sky, the temperature, the next 24 hours, rain, UV and the 7-day forecast.</li>
+        <li><strong>Daylight.</strong> Sunrise, sunset, solar noon, twilight and the moon for any date, how much the day grew or shrank since yesterday, and the whole year in charts.</li>
+        <li><strong>Map.</strong> Radar, rain and snow, clouds, storm warnings and storm tracks.</li>
+        <li><strong>Alerts.</strong> Weather alerts for your place, and for the rest of the U.S.</li>
+        <li><strong>Places.</strong> Search, use your location, and keep saved and recent places, each with its next sunrise or sunset in its own time zone.</li>
+        <li><strong>Made to feel at home.</strong> Light and dark appearance, a weather animation, and a choice of app icons.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="links">
+      <a href="mailto:webdomain@ssmalone.net">webdomain@ssmalone.net</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="copyright">&copy; <span id="year"></span> SCOTT — INSERT COIN TO CONTINUE</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
